@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "discovery": {
+    "owner": "Devf7en",
+    "strategy": "stable-github-repository-id",
+    "status": "pending"
+  },
+  "batch": "1",
+  "entries": [
+    {
+      "entry": 1,
+      "name": "UCC",
+      "displayName": "b3Ɛq::UCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 2,
+      "name": "HCC",
+      "displayName": "b3Ɛq::HCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 3,
+      "name": "Vault",
+      "displayName": "b3Ɛq::Vault",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 4,
+      "name": "Core",
+      "displayName": "b3Ɛq::Core",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 5,
+      "name": "ABC",
+      "displayName": "b3Ɛq::ABC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 6,
+      "name": "ACC",
+      "displayName": "b3Ɛq::ACC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 7,
+      "name": "AICC",
+      "displayName": "b3Ɛq::AICC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 8,
+      "name": "BCC",
+      "displayName": "b3Ɛq::BCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 9,
+      "name": "CCC",
+      "displayName": "b3Ɛq::CCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 10,
+      "name": "COMCC",
+      "displayName": "b3Ɛq::COMCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 11,
+      "name": "CRMCC",
+      "displayName": "b3Ɛq::CRMCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 12,
+      "name": "DCC",
+      "displayName": "b3Ɛq::DCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 13,
+      "name": "ECC",
+      "displayName": "b3Ɛq::ECC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 14,
+      "name": "EMCC",
+      "displayName": "b3Ɛq::EMCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 15,
+      "name": "FCC",
+      "displayName": "b3Ɛq::FCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 16,
+      "name": "GCC",
+      "displayName": "b3Ɛq::GCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 17,
+      "name": "HCC",
+      "displayName": "b3Ɛq::HCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 18,
+      "name": "HRCC",
+      "displayName": "b3Ɛq::HRCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 19,
+      "name": "ICC",
+      "displayName": "b3Ɛq::ICC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 20,
+      "name": "KCC",
+      "displayName": "b3Ɛq::KCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 21,
+      "name": "LCC",
+      "displayName": "b3Ɛq::LCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 22,
+      "name": "MCC",
+      "displayName": "b3Ɛq::MCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 23,
+      "name": "NCC",
+      "displayName": "b3Ɛq::NCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 24,
+      "name": "OCC",
+      "displayName": "b3Ɛq::OCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 25,
+      "name": "PCC",
+      "displayName": "b3Ɛq::PCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 26,
+      "name": "RCC",
+      "displayName": "b3Ɛq::RCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 27,
+      "name": "SCC",
+      "displayName": "b3Ɛq::SCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 28,
+      "name": "SEC",
+      "displayName": "b3Ɛq::SEC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 29,
+      "name": "WCC",
+      "displayName": "b3Ɛq::WCC",
+      "assetStatus": "pending-import"
+    },
+    {
+      "entry": 30,
+      "name": "XCC",
+      "displayName": "b3Ɛq::XCC",
+      "assetStatus": "pending-import"
+    }
+  ]
+}
