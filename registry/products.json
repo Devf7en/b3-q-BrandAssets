@@ -186,6 +186,13 @@
       "name": "XCC",
       "displayName": "b3Ɛq::XCC",
       "assetStatus": "pending-import"
+    },
+    {
+      "entry": 31,
+      "name": "PayHub",
+      "displayName": "b3Ɛq::PayHub",
+      "assetStatus": "available",
+      "path": "distribution/svg/PayHub/"
     }
   ]
 }

@@ -6,3 +6,7 @@ Design authority: [Universal Design Framework](https://github.com/Devf7en/Univer
 Public access does not imply trademark or commercial usage permission. Publish approved distribution artwork only; keep restricted source artwork outside this public repository.
 
 See [architecture](docs/architecture.md), [agent instructions](AGENTS.md), [TODO](TODO.md), and [registry](registry/products.json).
+
+## [b3Ɛq::PayHub](distribution/svg/PayHub/)
+
+[Black lettering](distribution/svg/PayHub/black.svg) · [White lettering](distribution/svg/PayHub/white.svg) · [Adaptive integration](distribution/svg/PayHub/README.md)
