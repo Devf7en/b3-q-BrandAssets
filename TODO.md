@@ -7,3 +7,4 @@
 - [ ] BRAND-006 Publish versioned public assets, gallery and GitHub Pages; verify URLs.
 - [ ] BRAND-007 Define approved trademark usage and source custody.
 - [ ] BRAND-008 Build Control Center and read-only Observatory.
+- [x] BRAND-009 Add b3Ɛq::PayHub to the public collection. [Artwork and checks](distribution/svg/PayHub/README.md)
